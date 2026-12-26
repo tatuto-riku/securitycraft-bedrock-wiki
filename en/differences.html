@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Differences from Java - SecurityCraft for Bedrock Wiki</title><link rel="stylesheet" href="../assets/style.css"><link rel="icon" href="../assets/icons/securitycraft__keypad.png">
+<link rel="alternate" hreflang="ja" href="../differences.html"><script>(function(){var k="scwiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="en"){var a=document.querySelector('link[rel=alternate][hreflang="ja"]');if(a)location.replace(a.href+location.hash)}})();
+function scLang(l){try{localStorage.setItem("scwiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="Menu">☰</button>
+<div class="lang-switch" role="group" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><a href="../differences.html" hreflang="ja" lang="ja" onclick="scLang('ja')">日本語</a><span class="on" lang="en">English</span></div><nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="../assets/icons/securitycraft__keypad.png" alt="" loading="lazy"><span>SecurityCraft<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">Home</a></li><li class="group">First steps</li><li><a href="getting-started.html">Getting Started</a></li><li><a href="basics.html">Basics and Terms</a></li><li class="group">Blocks and devices</li><li><a href="blocks.html">Reinforced Blocks</a></li><li><a href="doors.html">Doors</a></li><li><a href="keycards.html">Keycards</a></li><li><a href="modules.html">Modules</a></li><li><a href="storage.html">Storage</a></li><li><a href="detection.html">Detection and Alarms</a></li><li><a href="traps.html">Traps and Mines</a></li><li><a href="sentry.html">Sentry and Taser</a></li><li><a href="cameras.html">Security Cameras</a></li><li><a href="special.html">Special Devices</a></li><li class="group">Tools and reference</li><li><a href="tools.html">Tools</a></li><li><a href="examples.html">Examples</a></li><li><a href="faq.html">Troubleshooting</a></li><li><a href="recipes.html">All Recipes</a></li><li><a href="commands.html">Commands</a></li><li class="cur"><a href="differences.html">Differences from Java</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="credits.html">Credits</a></li></ul></nav><main><h1>Differences from Java</h1><p class="lead">For those who know SecurityCraft on Java Edition. Almost all items and blocks are here, but some things work differently to fit Bedrock Edition.</p><div class="toc"><a href="#general">In general</a><a href="#missing">Not ported</a><a href="#behaviour">Different behaviour</a></div><section id="general"><h2>In general</h2><ul>
+                    <li>Names are picked from the players who have been in the world, not typed. Teams are not supported.</li>
+                    <li>Buttons replace sliders.</li>
+                    <li>Only one player at a time can have a device's screen open.</li>
+                    <li>There is no comparator output.</li>
+                    <li>There is no config file. Other players' blocks can never be broken.</li>
+                </ul></section><section id="missing"><h2>Not ported</h2><ul>
+                    <li>Fake water and lava, and their buckets.</li>
+                    <li>The Universal Block Remover (just mine your own blocks).</li>
+                    <li>The reinforcer's tint setting (it shows the uses left instead).</li>
+                    <li>The recipes that copy monitors, remotes and sonic security systems.</li>
+                </ul></section><section id="behaviour"><h2>Different behaviour</h2><ul>
+                    <li><b>Keycards</b> do not stack. Limited use cards are items of their own.</li>
+                    <li><b>Reinforced ladders and scaffolding</b> look like the ordinary ones.</li>
+                    <li><b>Reinforced pistons</b> move their arm and blocks in an instant.</li>
+                    <li><b>Cage traps and block mines</b> react to being touched, not entered.</li>
+                    <li><b>Sentries</b> can take arrows, snowballs, eggs and wind charges from the container below. They cannot be disguised.</li>
+                    <li><b>Security cameras</b>: frames show no live picture; use them to look through. Watching a distant camera moves your body.</li>
+                    <li><b>Disguise modules</b> offer a list of looks to choose from.</li>
+                    <li><b>Block pockets</b> open only the wall next to somebody who may pass, for a moment. Anybody else who gets in then is sent back. The storage has 27 slots.</li>
+                    <li><b>Rift stabilizers</b> send back teleporters other than pearls after they moved. The signal strength is always odd.</li>
+                    <li><b>Sonic security systems</b> want every note of the tune to be right.</li>
+                    <li><b>Secret signs</b> do not open for writing when placed. Use them once.</li>
+                    <li><b>Reinforced lecterns</b> cannot show pages that begin with a digit or a quotation mark.</li>
+                    <li><b>Boats</b> steer in the direction you look, and the driver cannot open the chest while driving.</li>
+                    <li><b>Logs</b> keep 128 entries (Username Logger) and 200 entries (Block Change Detector).</li>
+                </ul></section><p class="next"><a href="gallery.html">Gallery →</a></p><footer>This site is generated from the add-on's files. This is an unofficial port, not affiliated with the original team.
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>

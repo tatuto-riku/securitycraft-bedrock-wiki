@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>原作との違い - SecurityCraft for Bedrock Wiki</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icons/securitycraft__keypad.png">
+<link rel="alternate" hreflang="en" href="en/differences.html"><script>(function(){var k="scwiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="ja"){var a=document.querySelector('link[rel=alternate][hreflang="en"]');if(a)location.replace(a.href+location.hash)}})();
+function scLang(l){try{localStorage.setItem("scwiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="メニュー">☰</button>
+<div class="lang-switch" role="group" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span class="on" lang="ja">日本語</span><a href="en/differences.html" hreflang="en" lang="en" onclick="scLang('en')">English</a></div><nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="assets/icons/securitycraft__keypad.png" alt="" loading="lazy"><span>SecurityCraft<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">トップ</a></li><li class="group">はじめに</li><li><a href="getting-started.html">はじめかた</a></li><li><a href="basics.html">基本操作と用語</a></li><li class="group">ブロックと装置</li><li><a href="blocks.html">強化ブロック</a></li><li><a href="doors.html">扉と出入口</a></li><li><a href="keycards.html">キーカード</a></li><li><a href="modules.html">モジュール</a></li><li><a href="storage.html">保管</a></li><li><a href="detection.html">検知と警報</a></li><li><a href="traps.html">罠と地雷</a></li><li><a href="sentry.html">セントリーとテーザー</a></li><li><a href="cameras.html">監視カメラ</a></li><li><a href="special.html">特殊な装置</a></li><li class="group">道具と資料</li><li><a href="tools.html">道具</a></li><li><a href="examples.html">使い方の例</a></li><li><a href="faq.html">困ったとき</a></li><li><a href="recipes.html">レシピ一覧</a></li><li><a href="commands.html">コマンド</a></li><li class="cur"><a href="differences.html">原作との違い</a></li><li><a href="gallery.html">ギャラリー</a></li><li><a href="credits.html">クレジット</a></li></ul></nav><main><h1>原作との違い</h1><p class="lead">Java 版の SecurityCraft を知っている人向けのページです。ほとんどのアイテムとブロックを移植していますが、統合版の仕組みに合わせて変えた所があります。</p><div class="toc"><a href="#general">全体</a><a href="#missing">移植していない物</a><a href="#behaviour">動きが違う物</a></div><section id="general"><h2>全体</h2><ul>
+                    <li>名前は文字入力ではなく、ワールドに入ったことのある人の一覧から選びます。チームには対応していません。</li>
+                    <li>スライダーの代わりに、ボタンで数字を変えます。</li>
+                    <li>1 つの装置の画面を同時に開けるのは 1 人だけです。</li>
+                    <li>コンパレーターで読み取る出力はありません。</li>
+                    <li>設定ファイルはありません。ほかの人のブロックは壊せない設定で固定です。</li>
+                </ul></section><section id="missing"><h2>移植していない物</h2><ul>
+                    <li>偽の水・溶岩と、そのバケツ。</li>
+                    <li>汎用ブロック除去機（自分の物は普通に掘って壊せます）。</li>
+                    <li>強化機の色合いの設定（代わりに残り回数が出ます）。</li>
+                    <li>モニター・リモコン・音波セキュリティシステムを複製するレシピ。</li>
+                </ul></section><section id="behaviour"><h2>動きが違う物</h2><ul>
+                    <li><b>キーカード</b>: 重ねて持てません。回数制限付きは別のアイテムです。</li>
+                    <li><b>強化されたはしご・足場</b>: 見た目は普通の物と同じです。</li>
+                    <li><b>強化されたピストン</b>: 腕もブロックも一瞬で動きます。</li>
+                    <li><b>ケージトラップ・ブロックに見える地雷</b>: 中に入るのではなく、触れると作動します。</li>
+                    <li><b>セントリー</b>: 下の容器から使える弾は、矢・雪玉・卵・ウィンドチャージです。偽装はできません。</li>
+                    <li><b>監視カメラ</b>: フレームに映像は映らず、使ってのぞきます。遠いカメラでは体が移動します。</li>
+                    <li><b>偽装モジュール</b>: 見た目は一覧から選びます。</li>
+                    <li><b>ポケットブロック</b>: 通れる人のそばの壁だけが、少しの間開きます。その間にほかの人が入ると、元の場所へ戻されます。倉庫は 27 枠です。</li>
+                    <li><b>リフトスタビライザー</b>: パール以外のテレポートは、いったん動いてから戻されます。信号の強さは奇数だけです。</li>
+                    <li><b>音波セキュリティシステム</b>: 途中の音も全部合っている必要があります。</li>
+                    <li><b>秘密の看板</b>: 置いた直後には編集画面が開きません。一度使ってください。</li>
+                    <li><b>強化された書見台</b>: 数字や引用符で始まるページは表示できません。</li>
+                    <li><b>ボート</b>: 視点の向きで操縦します。運転中の本人は、チェストを開けません。</li>
+                    <li><b>記録</b>: ユーザー名記録装置は 128 件、ブロックチェンジディテクターは 200 件までです。</li>
+                </ul></section><p class="next"><a href="gallery.html">ギャラリー →</a></p><footer>このサイトはアドオンのファイルから生成されています。非公式の移植であり、原作の開発チームとは関係ありません。
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>

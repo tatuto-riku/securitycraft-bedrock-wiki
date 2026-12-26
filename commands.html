@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>コマンド - SecurityCraft for Bedrock Wiki</title><link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icons/securitycraft__keypad.png">
+<link rel="alternate" hreflang="en" href="en/commands.html"><script>(function(){var k="scwiki-lang",c=null;try{c=localStorage.getItem(k)}catch(e){}
+if(!c)c=/^ja/i.test(navigator.language||"")?"ja":"en";if(c!=="ja"){var a=document.querySelector('link[rel=alternate][hreflang="en"]');if(a)location.replace(a.href+location.hash)}})();
+function scLang(l){try{localStorage.setItem("scwiki-lang",l)}catch(e){}}</script>
+</head><body><button class="menu" onclick="document.body.classList.toggle('open')" aria-label="メニュー">☰</button>
+<div class="lang-switch" role="group" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg><span class="on" lang="ja">日本語</span><a href="en/commands.html" hreflang="en" lang="en" onclick="scLang('en')">English</a></div><nav class="side"><a class="brand" href="index.html"><img class="brand-ic" src="assets/icons/securitycraft__keypad.png" alt="" loading="lazy"><span>SecurityCraft<br><small>for Bedrock Wiki</small></span></a><ul><li><a href="index.html">トップ</a></li><li class="group">はじめに</li><li><a href="getting-started.html">はじめかた</a></li><li><a href="basics.html">基本操作と用語</a></li><li class="group">ブロックと装置</li><li><a href="blocks.html">強化ブロック</a></li><li><a href="doors.html">扉と出入口</a></li><li><a href="keycards.html">キーカード</a></li><li><a href="modules.html">モジュール</a></li><li><a href="storage.html">保管</a></li><li><a href="detection.html">検知と警報</a></li><li><a href="traps.html">罠と地雷</a></li><li><a href="sentry.html">セントリーとテーザー</a></li><li><a href="cameras.html">監視カメラ</a></li><li><a href="special.html">特殊な装置</a></li><li class="group">道具と資料</li><li><a href="tools.html">道具</a></li><li><a href="examples.html">使い方の例</a></li><li><a href="faq.html">困ったとき</a></li><li><a href="recipes.html">レシピ一覧</a></li><li class="cur"><a href="commands.html">コマンド</a></li><li><a href="differences.html">原作との違い</a></li><li><a href="gallery.html">ギャラリー</a></li><li><a href="credits.html">クレジット</a></li></ul></nav><main><h1>コマンド</h1><p class="lead">広い範囲の所有者や強化をまとめて変えるコマンドです。チートを有効にしたワールドで、ゲームディレクター以上の権限が要ります。</p><section id="list"><h2>一覧</h2><table><tr><th>コマンド</th><th>内容</th></tr>
+                    <tr><td><code>/securitycraft:owner player &lt;from&gt; &lt;to&gt; [設定も消す] [名前]</code></td><td>範囲内の SecurityCraft のブロックの所有者を変える。名前を省くと自分</td></tr>
+                    <tr><td><code>/securitycraft:owner random &lt;from&gt; &lt;to&gt;</code></td><td>誰の物でもない、でたらめな所有者にする</td></tr>
+                    <tr><td><code>/securitycraft:owner reset &lt;from&gt; &lt;to&gt;</code></td><td>所有者を初期状態の名前に戻す</td></tr>
+                    <tr><td><code>/securitycraft:convert reinforce &lt;from&gt; [to]</code></td><td>範囲内のブロックを強化する（自分の物になる）</td></tr>
+                    <tr><td><code>/securitycraft:convert unreinforce &lt;from&gt; [to]</code></td><td>強化を解く</td></tr>
+                    <tr><td><code>/securitycraft:convert passcode_protect &lt;from&gt; [to]</code></td><td>チェスト・かまどなどをパスコード付きにする</td></tr>
+                    <tr><td><code>/securitycraft:convert remove_passcode_protection &lt;from&gt; [to]</code></td><td>パスコードの保護を外す</td></tr>
+                    <tr><td><code>/securitycraft:sc help</code></td><td>マニュアルの作り方を表示する（誰でも使えます）</td></tr></table>
+                    <ul>
+                        <li><code>&lt;from&gt;</code> <code>&lt;to&gt;</code> は、範囲の両端の座標です（例: <code>~-5 ~ ~-5 ~5 ~4 ~5</code>）。</li>
+                        <li>1 回に変えられるのは 32,768 ブロックまでです。</li>
+                    </ul>
+                    <div class="tip">例: まわりの建物をまとめて強化する → <code>/securitycraft:convert reinforce ~-10 ~-1 ~-10 ~10 ~6 ~10</code></div></section><p class="next"><a href="differences.html">原作との違い →</a></p><footer>このサイトはアドオンのファイルから生成されています。非公式の移植であり、原作の開発チームとは関係ありません。
+NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</footer></main><div id="mc-tip" hidden></div><script>(function(){var t=document.getElementById("mc-tip"),cur=null;
+function place(e){var x=e.clientX+14,y=e.clientY-26,w=t.offsetWidth,h=t.offsetHeight;
+if(x+w>innerWidth-4)x=e.clientX-w-10;if(y<4)y=e.clientY+18;if(y+h>innerHeight-4)y=innerHeight-h-4;t.style.left=x+"px";t.style.top=y+"px";}
+document.addEventListener("mouseover",function(e){var el=e.target.closest&&e.target.closest("[data-tip]");if(el===cur)return;cur=el;
+if(!el){t.hidden=true;return;}t.textContent="";el.getAttribute("data-tip").split("\n").forEach(function(l,i){var d=document.createElement("div");d.textContent=l;if(i)d.className="lore";t.appendChild(d);});t.hidden=false;place(e);});
+document.addEventListener("mousemove",function(e){if(cur)place(e);});
+document.addEventListener("scroll",function(){t.hidden=true;cur=null;},true);})();</script></body></html>
